@@ -32,6 +32,9 @@
 
 ## 开始 - 下载 HugoAura 源代码
 
+- [方法一: Git](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%B8%80-git)
+- [方法二: 直接下载源码包](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%BA%8C-%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%BA%90%E4%BB%A3%E7%A0%81%E5%8C%85)
+
 ### 方式一: Git
 
 > [!WARNING]
@@ -83,6 +86,9 @@
 
 ## 安装 Node.JS
 
+- [方法一: 直接安装](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E7%9B%B4%E6%8E%A5%E5%AE%89%E8%A3%85-nodejs-%E4%B8%8D%E6%8E%A8%E8%8D%90)
+- [方法二: NVM](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E4%BD%BF%E7%94%A8-nvm-%E6%8E%A8%E8%8D%90)
+
 需要用 `asar` 这个 NPM 包解包希沃管家的 ASAR 资源文件, 所以需要装 Node.JS。(HugoAura 本体无需 Node.JS 即可运行)
 
 ### 方法一: 直接安装 Node.JS (不推荐)
@@ -99,8 +105,6 @@
 
 > [!IMPORTANT]
 > 如果没有强迫症的话, 还是前面那种方法方便一点。(但是我有
->
-> 毕竟咱也不会拿希沃白板当开发设备... 对吧?
 
 1. 去下一个 [nvm-windows](https://github.com/coreybutler/nvm-windows/releases)。(`nvm-setup.exe`)
 
@@ -184,6 +188,9 @@
 ```
 
 ## 给 `main.js` 打补丁
+
+- [方法一: 记事本](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E6%AF%94%E8%BE%83%E6%9E%81%E7%AB%AF-%E4%B8%8D%E6%8E%A8%E8%8D%90)
+- [方法二: VSCode](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E5%85%88%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%90%A7-%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90)
 
 ### 方法一: 比较极端 (不推荐)
 
