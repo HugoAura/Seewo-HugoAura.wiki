@@ -75,7 +75,7 @@
 2. 导航到下载文件所在的目录, 解压源码包, 然后进入解压后文件夹。确保目录结构如下图所示:
 
 > [!TIP]
-> 源码根文件夹所在位置无需一致
+> 源码根文件夹所在位置无需与图中一致
 
 <div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="100%" /></div>
 
