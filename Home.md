@@ -5,7 +5,7 @@
 
 ## 👋 面向用户
 
-- [安装](./installation)
+- [安装](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85)
 
 ## ⌨ 面向开发者
 
