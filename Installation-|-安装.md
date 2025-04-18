@@ -39,7 +39,7 @@
 
 1. 从 [Git 官方网站](https://www.git-scm.org/) 下载 Windows 平台的 Git 安装包。
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/qxzLsRnlem6VEO4.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/qxzLsRnlem6VEO4.png" width="100%" /></div>
 
 2. 运行安装包, 使用默认选项进行安装, 直到安装完成。
 
@@ -55,13 +55,13 @@
 > [!TIP]
 > 您也可以将代码 clone 到其他位置, 如果您喜欢的话。
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/FHOPtlzEd4Z6gTU.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/FHOPtlzEd4Z6gTU.png" width="100%" /></div>
 
 
 5. 在看到如上图所示的输出后, 打开文件资源管理器, 进入 `下载 - HugoAura`, 确保看到如下图的目录结构:
 
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="100%" /></div>
 
 
 6. 🎉 好啦, 这一步已经完成啦 >w<。请继续前往 <a href="https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
@@ -70,14 +70,14 @@
 
 1. 访问 [HugoAura 的 GitHub 代码页](https://github.com/HugoAura/HugoAura), 点击绿色的 "Code" 按钮, 跟随下图操作:
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/CsWMj9J6OUkHntf.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/CsWMj9J6OUkHntf.png" width="100%" /></div>
 
 2. 导航到下载文件所在的目录, 解压源码包, 然后进入解压后文件夹。确保目录结构如下图所示:
 
 > [!TIP]
 > 源码根文件夹所在位置无需一致
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="100%" /></div>
 
 3. 🎉 祝贺你完成了这一步, 请继续前往 <a href="https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
 
@@ -91,7 +91,7 @@
 
 2. 安装完成后, 重新启动 `cmd`, 输入 `node -v`, 检查是否能获得类似下图的输出:
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/ZwHltVKd2ETYSCo.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/ZwHltVKd2ETYSCo.png" width="100%" /></div>
 
 3. ⏭ 完成啦, 进入 [下一步](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E8%BF%9B%E5%85%A5%E5%B8%8C%E6%B2%83%E7%AE%A1%E5%AE%B6-ssa-%E5%AE%89%E8%A3%85%E6%96%87%E4%BB%B6%E5%A4%B9--%E8%A7%A3%E9%99%A4%E8%AF%BB%E5%86%99%E9%99%90%E5%88%B6) 吧。
 
@@ -116,7 +116,7 @@
 
 检查输出是否类似下图:
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/dySjUkNhlvPtXFx.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/dySjUkNhlvPtXFx.png" width="100%" /></div>
 
 4. ✨ 好咯, 看看下一步是什么 ↓
 
@@ -145,7 +145,7 @@
 >
 > 请尝试使用管理员权限重新启动 `cmd`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/EfhQRjaLHB9PWMr.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/EfhQRjaLHB9PWMr.png" width="100%" /></div>
 
 ## 解包 ASAR & 移入 HugoAura 资源文件
 
@@ -169,7 +169,7 @@
 > explorer .
 ```
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/HoWuwpRedZ1Xrnb.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/HoWuwpRedZ1Xrnb.png" width="100%" /></div>
 
 4. 接下来把 HugoAura 的资源文件丢进去:
 
@@ -193,25 +193,25 @@
 
 > 直接在第一行添加 `const hook = require("./hook.js");`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/VbyGQ6ejX8zuFvt.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/VbyGQ6ejX8zuFvt.png" width="100%" /></div>
 
 3. 添加 Zeron 抢先加载注入:
 
 > 找到第一个 `n.m=e`, 在其前面加上 `;const zeron = require("./zeron.js");n = zeron(n);`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/atWlrAi7gMXmdnD.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/atWlrAi7gMXmdnD.png" width="100%" /></div>
 
 4. 调用主进程 Hook:
 
 > 找到唯一一个 `c.canOpenDevTool`, 向前找到 `let f=new s(Object.assign({},{transparent:!0,`, 在 `let f` 前加上 `;hook({ central: n, windowName: this.wname, config: c });`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/wZSCmyglTzGL6xh.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/wZSCmyglTzGL6xh.png" width="100%" /></div>
 
 5. 添加 Preload 注入:
 
 > 再次找到唯一一个 `c.canOpenDevTool`, 在其后面直接加上 `,preload: __dirname + "\\preload.js"`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/GVeN5AdYTyZpimH.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/GVeN5AdYTyZpimH.png" width="100%" /></div>
 
 6. 好啦... 啊啊 累死了 >.<
 
@@ -229,7 +229,7 @@
 
 > 第一步: 首行 `const hook = require("./hook.js");`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/fdwsohXmzlk1826.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/fdwsohXmzlk1826.png" width="100%" /></div>
 
 > 第二步: `o.exports;}` 后换行
 
@@ -238,15 +238,15 @@ const zeron = require("./zeron.js");
 n = zeron(n);
 ```
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/iRHAQDO4dtbEqyn.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/iRHAQDO4dtbEqyn.png" width="100%" /></div>
 
 > 第三步: 找到 `c.canOpenDevTool`, 向上跳到 `let f = new s(`, 在上一行添加 `hook({ central: n, windowName: this.wname, config: c });`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/7XQ8sxVIpOfT9FN.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/7XQ8sxVIpOfT9FN.png" width="100%" /></div>
 
 > 第四步: 在 `c.canOpenDevTool` 后换行添加 `preload: __dirname + "\\preload.js",`
 
-<div align="center"><img src="https://s2.loli.net/2025/04/18/lZsXTd6pFnik5QL.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/18/lZsXTd6pFnik5QL.png" width="100%" /></div>
 
 6. 🎉 完成!
 
@@ -263,4 +263,4 @@ n = zeron(n);
 
 3. 应该装好了... 看看右上角有没有这个标?
 
-<div align="center"><img src="https://s2.loli.net/2025/04/19/r7Dqv6YuBMOJE5f.png" width="75%" /></div>
+<div align="center"><img src="https://s2.loli.net/2025/04/19/r7Dqv6YuBMOJE5f.png" width="100%" /></div>
