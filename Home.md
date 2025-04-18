@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://s2.loli.net/2025/04/18/2WNwT3Q1SlBIAVt.png" align="center" width="75%" />
+  <img src="https://s2.loli.net/2025/04/18/2WNwT3Q1SlBIAVt.png" />
   <h1>欢迎来到 HugoAura Wiki</h1>
 </div>
 
