@@ -64,7 +64,7 @@
 <div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="75%" /></div>
 
 
-6. 🎉 好啦, 这一步已经完成啦 >w<。请继续前往 <a href="">步骤二</a> 吧。
+6. 🎉 好啦, 这一步已经完成啦 >w<。请继续前往 <a href="https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
 
 ### 方式二: 直接下载源代码包
 
@@ -79,7 +79,7 @@
 
 <div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="75%" /></div>
 
-3. 🎉 祝贺你完成了这一步, 请继续前往 <a href="">步骤二</a> 吧。
+3. 🎉 祝贺你完成了这一步, 请继续前往 <a href="https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
 
 ## 安装 Node.JS
 
@@ -93,7 +93,7 @@
 
 <div align="center"><img src="https://s2.loli.net/2025/04/18/ZwHltVKd2ETYSCo.png" width="75%" /></div>
 
-3. ⏭ 完成啦, 进入 [下一步]() 吧。
+3. ⏭ 完成啦, 进入 [下一步](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E8%BF%9B%E5%85%A5%E5%B8%8C%E6%B2%83%E7%AE%A1%E5%AE%B6-ssa-%E5%AE%89%E8%A3%85%E6%96%87%E4%BB%B6%E5%A4%B9--%E8%A7%A3%E9%99%A4%E8%AF%BB%E5%86%99%E9%99%90%E5%88%B6) 吧。
 
 ### 方法二: 使用 NVM (推荐)
 
