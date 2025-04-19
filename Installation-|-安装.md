@@ -32,8 +32,8 @@
 
 ## 开始 - 下载 HugoAura 源代码
 
-- [方法一: Git](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%B8%80-git)
-- [方法二: 直接下载源码包](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%BA%8C-%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%BA%90%E4%BB%A3%E7%A0%81%E5%8C%85)
+- [方法一: Git](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%B8%80-git)
+- [方法二: 直接下载源码包](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%BA%8C-%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%BA%90%E4%BB%A3%E7%A0%81%E5%8C%85)
 
 ### 方式一: Git
 
@@ -52,7 +52,7 @@
 
 ```
 > cd Downloads
-> git clone https://github.com/HugoAura/HugoAura.git
+> git clone https://github.com/HugoAura/Seewo-HugoAura.git
 ```
 
 > [!TIP]
@@ -67,11 +67,11 @@
 <div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="100%" /></div>
 
 
-6. 🎉 好啦, 这一步已经完成啦 >w<。请继续前往 <a href="https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
+6. 🎉 好啦, 这一步已经完成啦 >w<。请继续前往 <a href="https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
 
 ### 方式二: 直接下载源代码包
 
-1. 访问 [HugoAura 的 GitHub 代码页](https://github.com/HugoAura/HugoAura), 点击绿色的 "Code" 按钮, 跟随下图操作:
+1. 访问 [HugoAura 的 GitHub 代码页](https://github.com/HugoAura/Seewo-HugoAura), 点击绿色的 "Code" 按钮, 跟随下图操作:
 
 <div align="center"><img src="https://s2.loli.net/2025/04/18/CsWMj9J6OUkHntf.png" width="100%" /></div>
 
@@ -82,12 +82,12 @@
 
 <div align="center"><img src="https://s2.loli.net/2025/04/18/UmWXwIxTO1PJvlg.png" width="100%" /></div>
 
-3. 🎉 祝贺你完成了这一步, 请继续前往 <a href="https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
+3. 🎉 祝贺你完成了这一步, 请继续前往 <a href="https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
 
 ## 安装 Node.JS
 
-- [方法一: 直接安装](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E7%9B%B4%E6%8E%A5%E5%AE%89%E8%A3%85-nodejs-%E4%B8%8D%E6%8E%A8%E8%8D%90)
-- [方法二: NVM](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E4%BD%BF%E7%94%A8-nvm-%E6%8E%A8%E8%8D%90)
+- [方法一: 直接安装](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E7%9B%B4%E6%8E%A5%E5%AE%89%E8%A3%85-nodejs-%E4%B8%8D%E6%8E%A8%E8%8D%90)
+- [方法二: NVM](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E4%BD%BF%E7%94%A8-nvm-%E6%8E%A8%E8%8D%90)
 
 需要用 `asar` 这个 NPM 包解包希沃管家的 ASAR 资源文件, 所以需要装 Node.JS。(HugoAura 本体无需 Node.JS 即可运行)
 
@@ -99,7 +99,7 @@
 
 <div align="center"><img src="https://s2.loli.net/2025/04/18/ZwHltVKd2ETYSCo.png" width="100%" /></div>
 
-3. ⏭ 完成啦, 进入 [下一步](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E8%BF%9B%E5%85%A5%E5%B8%8C%E6%B2%83%E7%AE%A1%E5%AE%B6-ssa-%E5%AE%89%E8%A3%85%E6%96%87%E4%BB%B6%E5%A4%B9--%E8%A7%A3%E9%99%A4%E8%AF%BB%E5%86%99%E9%99%90%E5%88%B6) 吧。
+3. ⏭ 完成啦, 进入 [下一步](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E8%BF%9B%E5%85%A5%E5%B8%8C%E6%B2%83%E7%AE%A1%E5%AE%B6-ssa-%E5%AE%89%E8%A3%85%E6%96%87%E4%BB%B6%E5%A4%B9--%E8%A7%A3%E9%99%A4%E8%AF%BB%E5%86%99%E9%99%90%E5%88%B6) 吧。
 
 ### 方法二: 使用 NVM (推荐)
 
@@ -143,6 +143,9 @@
 2. 输入 `fltmc filters`, 列出文件系统过滤驱动。
 
 3. 如果输出中有类似 `SeewoKeLiteLady` 的字样, 执行 `fltmc unload SeewoKeLiteLady`:
+
+> [!TIP]
+> 如果设备还未绑定学校, 则不会看到此过滤驱动。
 
 > [!CAUTION]
 > **操作被拒绝?**
@@ -189,8 +192,8 @@
 
 ## 给 `main.js` 打补丁
 
-- [方法一: 记事本](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E6%AF%94%E8%BE%83%E6%9E%81%E7%AB%AF-%E4%B8%8D%E6%8E%A8%E8%8D%90)
-- [方法二: VSCode](https://github.com/HugoAura/HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E5%85%88%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%90%A7-%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90)
+- [方法一: 记事本](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E6%AF%94%E8%BE%83%E6%9E%81%E7%AB%AF-%E4%B8%8D%E6%8E%A8%E8%8D%90)
+- [方法二: VSCode](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E5%85%88%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%90%A7-%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90)
 
 ### 方法一: 比较极端 (不推荐)
 
