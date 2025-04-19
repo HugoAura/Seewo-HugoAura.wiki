@@ -183,7 +183,7 @@
 > [!CAUTION]
 > 复杂步骤, 请仔细操作
 
-<div align="center"><a href="https://s2.loli.net/2025/04/18/zmURbjoctfTerHq.jpg"><img src="https://s2.loli.net/2025/04/18/zmURbjoctfTerHq.jpg" width="100%" /></a></div>
+<div align="center"><a href="https://sm.ms/image/lbqr68e4Bpgc9kS" target="_blank"><img src="https://s2.loli.net/2025/04/19/lbqr68e4Bpgc9kS.png" ></a></div>
 
 ```
 将 <HugoAura Source>/src/aura 整个文件夹放到 <SSA 安装目录>/resources/ 下, 变成 <SSA 安装目录>/resources/aura 。
