@@ -30,7 +30,7 @@
 > - 至少 15 分钟的空余时间 (对于高级用户, 可能需要至少 5 分钟的空余时间)
 > - 基本设备访问权限 (不要操作了一半被老师逮住了 TwT)
 
-## 开始 - 下载 HugoAura 源代码
+## 一、开始 - 下载 HugoAura 源代码
 
 - [方法一: Git](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%B8%80-git)
 - [方法二: 直接下载源码包](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E5%BC%8F%E4%BA%8C-%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%BA%90%E4%BB%A3%E7%A0%81%E5%8C%85)
@@ -84,7 +84,7 @@
 
 3. 🎉 祝贺你完成了这一步, 请继续前往 <a href="https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E5%AE%89%E8%A3%85-nodejs">步骤二</a> 吧。
 
-## 安装 Node.JS
+## 二、安装 Node.JS
 
 - [方法一: 直接安装](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E7%9B%B4%E6%8E%A5%E5%AE%89%E8%A3%85-nodejs-%E4%B8%8D%E6%8E%A8%E8%8D%90)
 - [方法二: NVM](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E4%BD%BF%E7%94%A8-nvm-%E6%8E%A8%E8%8D%90)
@@ -124,7 +124,7 @@
 
 4. ✨ 好咯, 看看下一步是什么 ↓
 
-## 进入希沃管家 SSA 安装文件夹 & 解除读写限制
+## 三、进入希沃管家 SSA 安装文件夹 & 解除读写限制
 
 > [!TIP]
 > `SSA` == `SeewoServiceAssistant`
@@ -154,7 +154,7 @@
 
 <div align="center"><img src="https://s2.loli.net/2025/04/18/EfhQRjaLHB9PWMr.png" width="100%" /></div>
 
-## 解包 ASAR & 移入 HugoAura 资源文件
+## 四、解包 ASAR & 移入 HugoAura 资源文件
 
 1. 先设个 `npm` 镜像吧:
 
@@ -190,7 +190,7 @@
 将 <HugoAura Source>/src/core/ 下的所有文件都移到 <SSA 安装目录>/resources/app-unpacked/ 下。
 ```
 
-## 给 `main.js` 打补丁
+## 五、给 `main.js` 打补丁
 
 - [方法一: 记事本](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%B8%80-%E6%AF%94%E8%BE%83%E6%9E%81%E7%AB%AF-%E4%B8%8D%E6%8E%A8%E8%8D%90)
 - [方法二: VSCode](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E6%96%B9%E6%B3%95%E4%BA%8C-%E5%85%88%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%90%A7-%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90)
