@@ -41,7 +41,7 @@
 
 您可以选择使用一键安装脚本, 或完全手动安装。
 
-- [一键安装]()
+- [一键安装](https://github.com/HugoAura/Seewo-HugoAura/wiki/Auto-Installation-%7C-%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85)
 - [手动安装](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E4%B8%80%E5%BC%80%E5%A7%8B---%E4%B8%8B%E8%BD%BD-hugoaura-%E6%BA%90%E4%BB%A3%E7%A0%81)
 
 > [!IMPORTANT]
