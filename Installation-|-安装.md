@@ -26,9 +26,34 @@
 > - 运行与 HugoAura 兼容的希沃管家版本
 
 > [!IMPORTANT]
+>
 > 请确认您具有以下操作条件:
+>
+> **针对手动安装:**
 > - 至少 15 分钟的空余时间 (对于高级用户, 可能需要至少 5 分钟的空余时间)
 > - 基本设备访问权限 (不要操作了一半被老师逮住了 TwT)
+>
+> **针对一键安装:**
+> - 大约 3 分钟的空余时间
+> - 基本设备访问权限
+
+## 〇、选择安装方式
+
+您可以选择使用一键安装脚本, 或完全手动安装。
+
+- [一键安装]()
+- [手动安装](https://github.com/HugoAura/Seewo-HugoAura/wiki/Installation-%7C-%E5%AE%89%E8%A3%85#%E4%B8%80%E5%BC%80%E5%A7%8B---%E4%B8%8B%E8%BD%BD-hugoaura-%E6%BA%90%E4%BB%A3%E7%A0%81)
+
+> [!IMPORTANT]
+>
+> 如无特殊需求, 建议使用一键安装。
+>
+> 如果担心一键安装可能存在恶意行为, 请使用手动安装。但实际上, 一键安装使用的所有资源都是:
+>
+> - 开放源代码 ([一键安装的具体实现](https://github.com/HugoAura/HugoAura-Install))
+> - 公开 ([使用的预 patch ASAR 包](https://github.com/HugoAura/HugoAura-Resources), 可自行解包)
+>
+> 的。
 
 ## 一、开始 - 下载 HugoAura 源代码
 
