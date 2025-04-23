@@ -15,7 +15,7 @@
 
 > [!TIP]
 >
-> 使用 PyInstaller 打包。如果您对安全性有担忧, 您可以 clone `HugoAura/HugoAura-Install` 的源代码。使用 `poetry` 安装相关依赖后, 运行 `scripts/build.bat` 即可打包。
+> 使用 PyInstaller 打包。如果您对安全性有担忧, 您可以 clone `HugoAura/HugoAura-Install` 的源代码。使用 `poetry` 安装相关依赖后, 运行 `scripts/build.bat` 打包。
 
 ## 二、运行 EXE 包
 
